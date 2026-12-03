@@ -765,7 +765,6 @@ PRODUCT_PACKAGES += \
     libormshalclient \
     libwvhidl \
     libwvdrmengine \
-    oplus.sensors.ssc \
     vendor.oplus.hardware.appradio@1.0 \
     vendor.oplus.hardware.biometrics.fingerprintservice@1.0 \
     vendor.oplus.hardware.ims@1.0 \
